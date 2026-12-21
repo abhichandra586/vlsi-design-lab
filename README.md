@@ -7,21 +7,22 @@ circuit and layout levels.
 
 ## Experiments
 
-| #  | Experiment                         | Status      |
-|----|------------------------------------|-------------|
-| 01 | [CMOS Inverter](01-cmos-inverter)  | Done        |
-| 02 | NAND and NOR gates                 | Coming soon |
-| 03 | XOR and XNOR gates                 | Coming soon |
-| 04 | AOI / OAI logic                    | Coming soon |
-| 05 | Full adder                         | Coming soon |
-| 06 | Full subtractor                    | Coming soon |
-| 07 | Decoder (2x4, 3x8)                 | Coming soon |
-| 08 | SR and D latch                     | Coming soon |
-| 09 | 3-bit asynchronous counter         | Coming soon |
-| 10 | SRAM cell                          | Coming soon |
-| 11 | NMOS and PMOS characteristics      | Coming soon |
-| 12 | Common source amplifier            | Coming soon |
-| 13 | Common drain amplifier             | Coming soon |
+| #   | Experiment                         | Status      |
+|-----|------------------------------------|-------------|
+| 01  | [CMOS Inverter](01-cmos-inverter)  | Done        |
+| 02a | [NAND gate](02a-nand-gate)         | Done        |
+| 02b | NOR gate                           | Coming soon |
+| 03  | XOR and XNOR gates                 | Coming soon |
+| 04  | AOI / OAI logic                    | Coming soon |
+| 05  | Full adder                         | Coming soon |
+| 06  | Full subtractor                    | Coming soon |
+| 07  | Decoder (2x4, 3x8)                 | Coming soon |
+| 08  | SR and D latch                     | Coming soon |
+| 09  | 3-bit asynchronous counter         | Coming soon |
+| 10  | SRAM cell                          | Coming soon |
+| 11  | NMOS and PMOS characteristics      | Coming soon |
+| 12  | Common source amplifier            | Coming soon |
+| 13  | Common drain amplifier             | Coming soon |
 
 ## Tools
 
@@ -37,7 +38,9 @@ vlsi-design-lab/
 ├── 01-cmos-inverter/
 │   ├── README.md
 │   └── images/
-├── 02-nand-nor/
+├── 02a-nand-gate/
+│   ├── README.md
+│   └── images/
 └── ...
 ```
 
