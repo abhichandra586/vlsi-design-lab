@@ -11,7 +11,7 @@ circuit and layout levels.
 |-----|------------------------------------|-------------|
 | 01  | [CMOS Inverter](01-cmos-inverter)  | Done        |
 | 02a | [NAND gate](02a-nand-gate)         | Done        |
-| 02b | NOR gate                           | Coming soon |
+| 02b | [NOR gate](02b-nor-gate)           | Done        |
 | 03  | XOR and XNOR gates                 | Coming soon |
 | 04  | AOI / OAI logic                    | Coming soon |
 | 05  | Full adder                         | Coming soon |
@@ -39,6 +39,9 @@ vlsi-design-lab/
 │   ├── README.md
 │   └── images/
 ├── 02a-nand-gate/
+│   ├── README.md
+│   └── images/
+├── 02b-nor-gate/
 │   ├── README.md
 │   └── images/
 └── ...
